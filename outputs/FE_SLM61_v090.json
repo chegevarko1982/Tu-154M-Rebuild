@@ -1,0 +1,632 @@
+{
+  "2154": {
+    "name": "cockpit_eng_lamps_M_RUS_llsmall_apu_gen_on_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m000",
+    "tile": [
+      0,
+      0
+    ],
+    "center": [
+      3464.0,
+      569.625
+    ],
+    "radius": [
+      94.0,
+      94.875
+    ],
+    "family": "green",
+    "profile": "green",
+    "dye": [
+      0.04364616048356994,
+      1.0,
+      0.004252552028003605
+    ],
+    "transmission": 0.85,
+    "axis": 0.18627952689841668,
+    "mean": [
+      0.01466458771795684,
+      0.20205270728858662,
+      0.004713024308119476
+    ]
+  },
+  "2249": {
+    "name": "cockpit_eng_lamps_M_RUS_ll_left_bus_on_tr2_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m095",
+    "tile": [
+      1,
+      0
+    ],
+    "center": [
+      3462.0,
+      351.625
+    ],
+    "radius": [
+      94.0,
+      94.875
+    ],
+    "family": "amber",
+    "profile": "amber",
+    "dye": [
+      1.0,
+      0.5810555580920923,
+      0.006615073553863133
+    ],
+    "transmission": 0.91,
+    "axis": -0.029715162532340637,
+    "mean": [
+      0.21904082854692425,
+      0.13439160007286838,
+      0.008586512123231633
+    ]
+  },
+  "2250": {
+    "name": "cockpit_eng_lamps_M_RUS_llright_bus_on_tr1_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m096",
+    "tile": [
+      2,
+      0
+    ],
+    "center": [
+      3415.0,
+      2376.0
+    ],
+    "radius": [
+      95.0,
+      94.0
+    ],
+    "family": "amber",
+    "profile": "amber",
+    "dye": [
+      1.0,
+      0.05637956674424255,
+      0.0017642180150965212
+    ],
+    "transmission": 1.07,
+    "axis": -0.8973007949235953,
+    "mean": [
+      0.20224334413953293,
+      0.023548287114089385,
+      0.006323179204624976
+    ]
+  },
+  "2251": {
+    "name": "cockpit_eng_lamps_M_RUS_ll_small_pts250_n1_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m097",
+    "tile": [
+      3,
+      0
+    ],
+    "center": [
+      3684.0,
+      2367.0
+    ],
+    "radius": [
+      94.0,
+      95.0
+    ],
+    "family": "amber",
+    "profile": "amber",
+    "dye": [
+      1.0,
+      0.13206206259936643,
+      0.0014918112694823462
+    ],
+    "transmission": 0.84,
+    "axis": -0.15806415905017115,
+    "mean": [
+      0.167905328637642,
+      0.029083514311018112,
+      0.004399063036335157
+    ]
+  },
+  "2252": {
+    "name": "cockpit_eng_lamps_M_RUS_ll_small_pts250_n2_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m098",
+    "tile": [
+      4,
+      0
+    ],
+    "center": [
+      3953.0,
+      2359.0
+    ],
+    "radius": [
+      95.0,
+      95.0
+    ],
+    "family": "amber",
+    "profile": "amber",
+    "dye": [
+      1.0,
+      0.22028632942132204,
+      0.0030927910885448335
+    ],
+    "transmission": 0.98,
+    "axis": -0.19972434659980487,
+    "mean": [
+      0.20383543611355126,
+      0.05369974222722309,
+      0.005507566745239067
+    ]
+  },
+  "2253": {
+    "name": "cockpit_eng_lamps_M_RUS_llts_small_vu_on_1_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m099",
+    "tile": [
+      5,
+      0
+    ],
+    "center": [
+      3953.0,
+      2359.0
+    ],
+    "radius": [
+      95.0,
+      95.0
+    ],
+    "family": "amber",
+    "profile": "amber",
+    "dye": [
+      1.0,
+      0.22028632942132204,
+      0.0030927910885448335
+    ],
+    "transmission": 1.03,
+    "axis": -0.19972434659980487,
+    "mean": [
+      0.22090813797313824,
+      0.057596178552334294,
+      0.006168109929080604
+    ]
+  },
+  "2254": {
+    "name": "cockpit_eng_lamps_M_RUS_lll_turn_off_bat_1_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m100",
+    "tile": [
+      6,
+      0
+    ],
+    "center": [
+      3464.0,
+      118.78125
+    ],
+    "radius": [
+      94.0,
+      94.59375
+    ],
+    "family": "red",
+    "profile": "red",
+    "dye": [
+      1.0,
+      0.005312417934343509,
+      0.02494436092992589
+    ],
+    "transmission": 0.92,
+    "axis": -0.2423265671510533,
+    "mean": [
+      0.22622917275367446,
+      0.013547432590836923,
+      0.01980933670841156
+    ]
+  },
+  "2255": {
+    "name": "cockpit_eng_lamps_M_RUS_llleft_bus_use_bat_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m101",
+    "tile": [
+      7,
+      0
+    ],
+    "center": [
+      3421.0,
+      1712.5
+    ],
+    "radius": [
+      95.0,
+      94.5
+    ],
+    "family": "red",
+    "profile": "red",
+    "dye": [
+      1.0,
+      0.0049862804626463406,
+      0.01566890635742188
+    ],
+    "transmission": 0.82,
+    "axis": 0.3650393418289257,
+    "mean": [
+      0.17252541769923857,
+      0.008461780126708559,
+      0.011375828769520669
+    ]
+  },
+  "2256": {
+    "name": "cockpit_eng_lamps_M_RUS_lll_turn_off_bat_3_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m102",
+    "tile": [
+      0,
+      1
+    ],
+    "center": [
+      3428.0,
+      1931.5
+    ],
+    "radius": [
+      94.0,
+      94.5
+    ],
+    "family": "red",
+    "profile": "red",
+    "dye": [
+      1.0,
+      0.002451350023279873,
+      0.007239359817735048
+    ],
+    "transmission": 1.04,
+    "axis": 0.8637018419556367,
+    "mean": [
+      0.25617176754538956,
+      0.01484332957978204,
+      0.01834795960171688
+    ]
+  },
+  "2257": {
+    "name": "cockpit_eng_lamps_M_RUS_llts_small_vu_on_2_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m103",
+    "tile": [
+      1,
+      1
+    ],
+    "center": [
+      3415.0,
+      2375.0
+    ],
+    "radius": [
+      95.0,
+      95.0
+    ],
+    "family": "amber",
+    "profile": "amber",
+    "dye": [
+      1.0,
+      0.05643309305649375,
+      0.0017663170522231948
+    ],
+    "transmission": 0.89,
+    "axis": -0.8960436801037864,
+    "mean": [
+      0.15849309573480808,
+      0.016537774062822863,
+      0.0035575902165940186
+    ]
+  },
+  "2258": {
+    "name": "cockpit_eng_lamps_M_RUS_lll_turn_off_bat_2_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m104",
+    "tile": [
+      2,
+      1
+    ],
+    "center": [
+      3427.0,
+      2162.0
+    ],
+    "radius": [
+      95.0,
+      94.0
+    ],
+    "family": "red",
+    "profile": "red",
+    "dye": [
+      1.0,
+      0.006353122974018366,
+      0.025902852359004136
+    ],
+    "transmission": 0.81,
+    "axis": 0.7527579953449969,
+    "mean": [
+      0.17022472333267058,
+      0.006801813993903252,
+      0.010670591377209772
+    ]
+  },
+  "2259": {
+    "name": "cockpit_eng_lamps_M_RUS_llight_bus_use_bat_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m105",
+    "tile": [
+      3,
+      1
+    ],
+    "center": [
+      3464.0,
+      118.78125
+    ],
+    "radius": [
+      94.0,
+      94.59375
+    ],
+    "family": "red",
+    "profile": "red",
+    "dye": [
+      1.0,
+      0.005312417934343509,
+      0.02494436092992589
+    ],
+    "transmission": 1.03,
+    "axis": -0.2423265671510533,
+    "mean": [
+      0.2482784929554668,
+      0.016040046633842245,
+      0.02296812239181327
+    ]
+  },
+  "2260": {
+    "name": "cockpit_eng_lamps_M_RUS_lll_turn_off_bat_4_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m106",
+    "tile": [
+      4,
+      1
+    ],
+    "center": [
+      3421.0,
+      1710.5
+    ],
+    "radius": [
+      95.0,
+      94.5
+    ],
+    "family": "red",
+    "profile": "red",
+    "dye": [
+      1.0,
+      0.00482381337772991,
+      0.014800878976952354
+    ],
+    "transmission": 0.97,
+    "axis": 0.3760521609447888,
+    "mean": [
+      0.21114746261747563,
+      0.010133736450652298,
+      0.01388698612919896
+    ]
+  },
+  "2261": {
+    "name": "cockpit_eng_lamps_M_RUS_llll_bus_connected_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m107",
+    "tile": [
+      5,
+      1
+    ],
+    "center": [
+      3463.0,
+      351.625
+    ],
+    "radius": [
+      95.0,
+      94.875
+    ],
+    "family": "amber",
+    "profile": "amber",
+    "dye": [
+      1.0,
+      0.581350634515335,
+      0.006616169674751391
+    ],
+    "transmission": 1.02,
+    "axis": -0.029454322493740793,
+    "mean": [
+      0.2530272239893345,
+      0.15063519976187342,
+      0.00845537650168078
+    ]
+  },
+  "2262": {
+    "name": "cockpit_eng_lamps_M_RUS_llsmall_gen_fail_3_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m108",
+    "tile": [
+      6,
+      1
+    ],
+    "center": [
+      3428.0,
+      1930.5
+    ],
+    "radius": [
+      96.0,
+      95.5
+    ],
+    "family": "red",
+    "profile": "generator",
+    "dye": [
+      1.0,
+      0.0023627215552004246,
+      0.006872332586987128
+    ],
+    "transmission": 1.07,
+    "axis": 0.8682766839357842,
+    "mean": [
+      0.28781250319041557,
+      0.029785713110094144,
+      0.03572540534016434
+    ]
+  },
+  "2263": {
+    "name": "cockpit_eng_lamps_M_RUS_llsmall_gen_fail_2_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m109",
+    "tile": [
+      7,
+      1
+    ],
+    "center": [
+      3428.0,
+      2162.0
+    ],
+    "radius": [
+      94.0,
+      94.0
+    ],
+    "family": "red",
+    "profile": "generator",
+    "dye": [
+      1.0,
+      0.00614777518000036,
+      0.024444058355470207
+    ],
+    "transmission": 0.88,
+    "axis": 0.7566851104872215,
+    "mean": [
+      0.22817898047922383,
+      0.02381551282548172,
+      0.031157718149627592
+    ]
+  },
+  "2264": {
+    "name": "cockpit_eng_lamps_M_RUS_llsmall_gen_fail_1_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m110",
+    "tile": [
+      0,
+      2
+    ],
+    "center": [
+      3465.0,
+      117.59375
+    ],
+    "radius": [
+      95.0,
+      94.65625
+    ],
+    "family": "red",
+    "profile": "generator",
+    "dye": [
+      1.0,
+      0.0052874091835087185,
+      0.02466188129059582
+    ],
+    "transmission": 1.03,
+    "axis": -0.2475150840219484,
+    "mean": [
+      0.2549650259173339,
+      0.023771678566613542,
+      0.03183632897194342
+    ]
+  },
+  "2265": {
+    "name": "cockpit_eng_lamps_M_RUS_llll_emerg_inv_115_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m111",
+    "tile": [
+      1,
+      2
+    ],
+    "center": [
+      3685.0,
+      2368.0
+    ],
+    "radius": [
+      95.0,
+      94.0
+    ],
+    "family": "amber",
+    "profile": "amber",
+    "dye": [
+      1.0,
+      0.1316115795720167,
+      0.0014797908043744387
+    ],
+    "transmission": 0.87,
+    "axis": -0.15776751013784857,
+    "mean": [
+      0.19299326255425028,
+      0.0365982854824669,
+      0.006596574383683874
+    ]
+  },
+  "2266": {
+    "name": "cockpit_eng_lamps_M_RUS_ll_small_bus_npk_1_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m112",
+    "tile": [
+      2,
+      2
+    ],
+    "center": [
+      3463.0,
+      351.875
+    ],
+    "radius": [
+      95.0,
+      94.625
+    ],
+    "family": "amber",
+    "profile": "amber",
+    "dye": [
+      1.0,
+      0.581350634515335,
+      0.006616169674751391
+    ],
+    "transmission": 0.93,
+    "axis": -0.029454322493740793,
+    "mean": [
+      0.21815690033522886,
+      0.13133638697585628,
+      0.0071584461489631055
+    ]
+  },
+  "2267": {
+    "name": "cockpit_eng_lamps_M_RUS_ll_small_bus_npk_2_new_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m113",
+    "tile": [
+      3,
+      2
+    ],
+    "center": [
+      3953.0,
+      2359.0
+    ],
+    "radius": [
+      95.0,
+      95.0
+    ],
+    "family": "amber",
+    "profile": "amber",
+    "dye": [
+      1.0,
+      0.22028632942132204,
+      0.0030927910885448335
+    ],
+    "transmission": 1.09,
+    "axis": -0.19972434659980487,
+    "mean": [
+      0.23527621953539962,
+      0.06409929375667942,
+      0.008426806191968818
+    ]
+  },
+  "2268": {
+    "name": "cockpit_eng_lamps_M_RUS_llmall_apu_gen_on_new2_lit",
+    "object": "cockpit_eng_lamps_M_RUS_m114",
+    "tile": [
+      4,
+      2
+    ],
+    "center": [
+      3464.0,
+      569.625
+    ],
+    "radius": [
+      94.0,
+      94.875
+    ],
+    "family": "green",
+    "profile": "green",
+    "dye": [
+      0.04364616048356994,
+      1.0,
+      0.004252552028003605
+    ],
+    "transmission": 1.04,
+    "axis": 0.18627952689841668,
+    "mean": [
+      0.019006530232953647,
+      0.24099432780403607,
+      0.0061436935893001525
+    ]
+  }
+}
