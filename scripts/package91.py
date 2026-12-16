@@ -64,6 +64,17 @@ def material(k,m):
  elif m.endswith(('phenolic','ridge','Satin grey','Burnished steel','Oxide','Mount','Satin barrel','Exposed rim','70 • Enamel')):
   if m.startswith('FE70 • Enamel'):pb['baseColorFactor']=[.063,.254,.231,1]
   pb.update(metallicRoughnessTexture=tex['WEAR'],roughnessFactor=1)
+ if 'CAPS' in tex:
+  if m in ('V115 • Enamel','FE95 • SLM61 black enamel'):
+   tag='CAPS' if m.startswith('FE95') else 'RIM'
+   pb.update(baseColorTexture=tex[tag],baseColorFactor=[1]*4,metallicFactor=1,roughnessFactor=1,metallicRoughnessTexture=tex[tag+'_COMP'])
+   if tag=='CAPS':mat['normalTexture']=tex['CAPS_NORM']
+  elif 'glass' in m.lower():
+   # Standard alpha-blended PBR reflection proxy in the RC-39 material path.
+   pb.update(baseColorFactor=[.48,.57,.60,.16],metallicFactor=.68,roughnessFactor=.61,metallicRoughnessTexture=tex['WEAR'])
+  elif 'metallicRoughnessTexture' in pb and pb['metallicRoughnessTexture']==tex['WEAR']:
+   pb['roughnessFactor']={'FE76 • Burnished steel':.80,'FE78 • Satin grey':.94,'FE70 • Mount':.78,'FE83 • Oxide':.86}.get(m,1)
+   if m=='FE70 • Enamel':pb['metallicFactor']=0.
  materials[m]=len(g['materials']);g['materials'].append(mat)
  return materials[m]
 views=g['bufferViews'];acs=g['accessors']

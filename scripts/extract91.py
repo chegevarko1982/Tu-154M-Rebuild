@@ -22,6 +22,9 @@ shared=[2122,2155,2345,2352,2392]
 replace=[*range(1674,1747,2),*map(int,lamps)]
 targets={par[i]:i for i in replace if d[i].hide_render}
 drops={2858:list(range(2522,2594)),2131:list(range(154))}
+v95=Path(bpy.data.filepath).stem in ('Tu154M_FE_v095','Tu154M_FE_v096')
+if v95:
+ drops.update({1415:list(range(8571,9163)),1076:list(range(15726,15870))})
 parts=collections.defaultdict(list);mats={}
 for o in s.objects:
  i=o.get('node_id')
@@ -50,6 +53,8 @@ for o in s.objects:
   bs=next((x for x in ma.node_tree.nodes if x.type=='BSDF_PRINCIPLED'),None)
   if bs:mats[name]=[bs.inputs[0].default_value[:3],bs.inputs['Metallic'].default_value,bs.inputs['Roughness'].default_value]
   uvkey=next((x.uv_map for x in ma.node_tree.nodes if x.type=='UVMAP'),'TEXCOORD_0')
+  if v95 and name=='V115 • Enamel':uvkey='FE95_Rim'
+  if v95 and 'glass' in name.lower():uvkey='FE89_Wear'
   if name=='native':uvkey='TEXCOORD_0'
   uv=np.array([a.uv[:] for a in m.uv_layers[uvkey].data])[ix] if uvkey in m.uv_layers else np.zeros((len(ix),2))
   uv[:,1]=1-uv[:,1]

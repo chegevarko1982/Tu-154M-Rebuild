@@ -8,6 +8,10 @@ import json,sys
 out=Path('work/tex91')
 out.mkdir(exist_ok=True)
 FILES={'ALBD':'FE_panel_v089_ALBD','COMP':'FE_panel_v089_COMP','NORM':'FE_panel_v088_NORM_DX','LIT':'FE_SLM61_v090_LIT','SCALE':'FE_scales62','VOLT':'V115_v061','INDEX':'FE91_INDEX','WEAR':'FE91_WEAR'}
+if '--v095' in sys.argv or Path('work/v095.stage').is_file():
+    FILES.update(ALBD='FE_panel_v095_ALBD',COMP='FE_panel_v095_COMP',WEAR='FE_controls_v095_COMP',
+                 RIM='FE_rims_v095_ALBD',RIM_COMP='FE_rims_v095_COMP',
+                 CAPS='FE_caps_v095_ALBD',CAPS_COMP='FE_caps_v095_COMP',CAPS_NORM='FE_caps_v095_NORM_DX')
 def snorm(im):
     # BC5 SNORM comprises two BC4 SNORM blocks per 4 x 4 texels.
     a=np.asarray(im)[:,:,:2].astype(np.int16)-128
@@ -41,7 +45,7 @@ def convert(k):
     w,h=im.size
     assert (w&(w-1))==(h&(h-1))==0
     template={142:'ANTENNA_NORM',133:'ANTENNA_COMP',137:'COCKPIT_ENG_PANEL_RUS'}
-    fmt=142 if k=='NORM' else 133 if k in ('COMP','WEAR') else 137
+    fmt=142 if k.endswith('NORM') else 133 if k.endswith('COMP') or k=='WEAR' else 137
     f=d/(template[fmt]+'.PNG.KTX2')
     with f.open('rb') as r: a=r.read(1024)
     head=list(struct.unpack_from('<13I2Q',a,12))
