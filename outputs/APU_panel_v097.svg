@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="269.088mm" height="193.306mm" viewBox="0 0 269.088 193.306">
+<title>Ту-154М · Панель запуска ВСУ · RA-85663 / LYS_1591 (v097)</title>
+<rect width="269.088" height="193.306" fill="#000"/>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+  <g id="border-top">
+    <path d="M1.5 1.80 H267.588" stroke-width="1.040"/>
+  </g>
+  <g id="header">
+    <g aria-label="З" transform="translate(22.500 9.200)"><title>З</title>
+      <path transform="translate(0.000 0) scale(0.40375 0.42500) translate(-3.250 -5)" stroke-width="1.880" d="M.3 1Q1.5 0 3 0C7.4 0 7.3 4.7 3.4 4.7H2.1M3.4 4.7C7.7 4.7 7.6 10 3 10Q1 10 0 8.8"/>
+    </g>
+    <g aria-label="А" transform="translate(44.500 9.200)"><title>А</title>
+      <path transform="translate(0.000 0) scale(0.40375 0.42500) translate(-3.500 -5)" stroke-width="1.880" d="M0 10L3 0H4L7 10M1 7H6"/>
+    </g>
+    <g aria-label="П" transform="translate(66.000 9.200)"><title>П</title>
+      <path transform="translate(0.000 0) scale(0.40375 0.42500) translate(-3.250 -5)" stroke-width="1.880" d="M0 10V0H6.5V10"/>
+    </g>
+    <g aria-label="У" transform="translate(88.500 9.200)"><title>У</title>
+      <path transform="translate(0.000 0) scale(0.40375 0.42500) translate(-3.250 -5)" stroke-width="1.880" d="M0 0L3.5 6.4M6.8 0L2.7 8.5Q2.1 10 0.6 10"/>
+    </g>
+    <g aria-label="С" transform="translate(111.000 9.200)"><title>С</title>
+      <path transform="translate(0.000 0) scale(0.40375 0.42500) translate(-3.250 -5)" stroke-width="1.880" d="M6.3 1.6C5 -1 0 -.5 0 3.2V6.8C0 10.5 5 11 6.3 8.3"/>
+    </g>
+    <g aria-label="К" transform="translate(134.000 9.200)"><title>К</title>
+      <path transform="translate(0.000 0) scale(0.40375 0.42500) translate(-3.250 -5)" stroke-width="1.880" d="M0 0V10M6.4 0L2.6 4.7L6.5 10M0 4.7H2.6"/>
+    </g>
+    <g aria-label="В" transform="translate(175.000 9.200)"><title>В</title>
+      <path transform="translate(0.000 0) scale(0.40375 0.42500) translate(-3.250 -5)" stroke-width="1.880" d="M0 0H3.7C7.2 0 7.2 4.8 3.7 4.8H0M3.7 4.8C7.6 4.8 7.6 10 3.7 10H0V0"/>
+    </g>
+    <g aria-label="С" transform="translate(193.600 9.200)"><title>С</title>
+      <path transform="translate(0.000 0) scale(0.40375 0.42500) translate(-3.250 -5)" stroke-width="1.880" d="M6.3 1.6C5 -1 0 -.5 0 3.2V6.8C0 10.5 5 11 6.3 8.3"/>
+    </g>
+    <g aria-label="У" transform="translate(212.500 9.200)"><title>У</title>
+      <path transform="translate(0.000 0) scale(0.40375 0.42500) translate(-3.250 -5)" stroke-width="1.880" d="M0 0L3.5 6.4M6.8 0L2.7 8.5Q2.1 10 0.6 10"/>
+    </g>
+  </g>
+  <g id="toggle-1748-main">
+    <g aria-label="ЗАПУСК" transform="translate(32.440 46.200)"><title>ЗАПУСК</title>
+      <path transform="translate(-7.705 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M.3 1Q1.5 0 3 0C7.4 0 7.3 4.7 3.4 4.7H2.1M3.4 4.7C7.7 4.7 7.6 10 3 10Q1 10 0 8.8"/>
+      <path transform="translate(-4.581 0) scale(0.27550 0.29000) translate(-3.500 -5)" stroke-width="1.950" d="M0 10L3 0H4L7 10M1 7H6"/>
+      <path transform="translate(-1.458 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M0 10V0H6.5V10"/>
+      <path transform="translate(1.596 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0L3.5 6.4M6.8 0L2.7 8.5Q2.1 10 0.6 10"/>
+      <path transform="translate(4.650 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M6.3 1.6C5 -1 0 -.5 0 3.2V6.8C0 10.5 5 11 6.3 8.3"/>
+      <path transform="translate(7.705 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0V10M6.4 0L2.6 4.7L6.5 10M0 4.7H2.6"/>
+    </g>
+    <g aria-label="ВЫКЛ." transform="translate(32.440 77.200)"><title>ВЫКЛ.</title>
+      <path transform="translate(-5.820 0) scale(0.27075 0.28500) translate(-3.250 -5)" stroke-width="1.950" d="M0 0H3.7C7.2 0 7.2 4.8 3.7 4.8H0M3.7 4.8C7.6 4.8 7.6 10 3.7 10H0V0"/>
+      <path transform="translate(-2.402 0) scale(0.27075 0.28500) translate(-4.300 -5)" stroke-width="1.950" d="M0 0V10H3.1C7 10 7 4.6 3.1 4.6H0M8.6 0V10"/>
+      <path transform="translate(1.015 0) scale(0.27075 0.28500) translate(-3.250 -5)" stroke-width="1.950" d="M0 0V10M6.4 0L2.6 4.7L6.5 10M0 4.7H2.6"/>
+      <path transform="translate(4.176 0) scale(0.27075 0.28500) translate(-3.350 -5)" stroke-width="1.950" d="M0 10Q1.2 10 1.5 7.6L2.2 0H6.7V10"/>
+      <path transform="translate(6.578 0) scale(0.27075 0.28500) translate(-0.450 -5)" stroke-width="1.950" d="M0 9.6V10"/>
+    </g>
+  </g>
+  <g id="toggle-1750-mode">
+    <g aria-label="ЗАПУСК" transform="translate(58.740 46.200)"><title>ЗАПУСК</title>
+      <path transform="translate(-7.705 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M.3 1Q1.5 0 3 0C7.4 0 7.3 4.7 3.4 4.7H2.1M3.4 4.7C7.7 4.7 7.6 10 3 10Q1 10 0 8.8"/>
+      <path transform="translate(-4.581 0) scale(0.27550 0.29000) translate(-3.500 -5)" stroke-width="1.950" d="M0 10L3 0H4L7 10M1 7H6"/>
+      <path transform="translate(-1.458 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M0 10V0H6.5V10"/>
+      <path transform="translate(1.596 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0L3.5 6.4M6.8 0L2.7 8.5Q2.1 10 0.6 10"/>
+      <path transform="translate(4.650 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M6.3 1.6C5 -1 0 -.5 0 3.2V6.8C0 10.5 5 11 6.3 8.3"/>
+      <path transform="translate(7.705 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0V10M6.4 0L2.6 4.7L6.5 10M0 4.7H2.6"/>
+    </g>
+    <g aria-label="ХОЛ." transform="translate(58.740 76.000)"><title>ХОЛ.</title>
+      <path transform="translate(-4.566 0) scale(0.25650 0.27000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0L6.5 10M6.5 0L0 10"/>
+      <path transform="translate(-1.060 0) scale(0.25650 0.27000) translate(-3.250 -5)" stroke-width="1.950" d="M0 3.3C0 -1.2 6.7 -1.2 6.7 3.3V6.7C6.7 11.2 0 11.2 0 6.7Z"/>
+      <path transform="translate(2.471 0) scale(0.25650 0.27000) translate(-3.350 -5)" stroke-width="1.950" d="M0 10Q1.2 10 1.5 7.6L2.2 0H6.7V10"/>
+      <path transform="translate(5.285 0) scale(0.25650 0.27000) translate(-0.450 -5)" stroke-width="1.950" d="M0 9.6V10"/>
+    </g>
+    <g aria-label="ПРОКР." transform="translate(58.740 80.500)"><title>ПРОКР.</title>
+      <path transform="translate(-7.066 0) scale(0.25650 0.27000) translate(-3.250 -5)" stroke-width="1.950" d="M0 10V0H6.5V10"/>
+      <path transform="translate(-3.953 0) scale(0.25650 0.27000) translate(-3.250 -5)" stroke-width="1.950" d="M0 10V0H3.5C7.4 0 7.4 5.7 3.5 5.7H0"/>
+      <path transform="translate(-0.839 0) scale(0.25650 0.27000) translate(-3.250 -5)" stroke-width="1.950" d="M0 3.3C0 -1.2 6.7 -1.2 6.7 3.3V6.7C6.7 11.2 0 11.2 0 6.7Z"/>
+      <path transform="translate(2.275 0) scale(0.25650 0.27000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0V10M6.4 0L2.6 4.7L6.5 10M0 4.7H2.6"/>
+      <path transform="translate(5.389 0) scale(0.25650 0.27000) translate(-3.250 -5)" stroke-width="1.950" d="M0 10V0H3.5C7.4 0 7.4 5.7 3.5 5.7H0"/>
+      <path transform="translate(7.785 0) scale(0.25650 0.27000) translate(-0.450 -5)" stroke-width="1.950" d="M0 9.6V10"/>
+    </g>
+  </g>
+  <g id="toggle-1752-bleed">
+    <g aria-label="ОТБОР" transform="translate(32.440 86.400)"><title>ОТБОР</title>
+      <path transform="translate(-6.335 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 3.3C0 -1.2 6.7 -1.2 6.7 3.3V6.7C6.7 11.2 0 11.2 0 6.7Z"/>
+      <path transform="translate(-3.134 0) scale(0.26600 0.28000) translate(-3.500 -5)" stroke-width="1.950" d="M0 0H7M3.5 0V10"/>
+      <path transform="translate(0.067 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M6.5 0H0V10H4C8 10 8 4.7 4 4.7H0"/>
+      <path transform="translate(3.201 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 3.3C0 -1.2 6.7 -1.2 6.7 3.3V6.7C6.7 11.2 0 11.2 0 6.7Z"/>
+      <path transform="translate(6.336 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 10V0H3.5C7.4 0 7.4 5.7 3.5 5.7H0"/>
+    </g>
+    <g aria-label="ВОЗДУХА" transform="translate(32.440 90.800)"><title>ВОЗДУХА</title>
+      <path transform="translate(-9.136 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0H3.7C7.2 0 7.2 4.8 3.7 4.8H0M3.7 4.8C7.6 4.8 7.6 10 3.7 10H0V0"/>
+      <path transform="translate(-6.113 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 3.3C0 -1.2 6.7 -1.2 6.7 3.3V6.7C6.7 11.2 0 11.2 0 6.7Z"/>
+      <path transform="translate(-3.090 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M.3 1Q1.5 0 3 0C7.4 0 7.3 4.7 3.4 4.7H2.1M3.4 4.7C7.7 4.7 7.6 10 3 10Q1 10 0 8.8"/>
+      <path transform="translate(-0.067 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 10L1.7 7.5L2.5 0H6.5V10M-.4 11.6V10H8V11.6"/>
+      <path transform="translate(2.956 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0L3.5 6.4M6.8 0L2.7 8.5Q2.1 10 0.6 10"/>
+      <path transform="translate(5.979 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0L6.5 10M6.5 0L0 10"/>
+      <path transform="translate(9.069 0) scale(0.26600 0.28000) translate(-3.500 -5)" stroke-width="1.950" d="M0 10L3 0H4L7 10M1 7H6"/>
+    </g>
+    <g aria-label="ЗАКРЫТ" transform="translate(32.440 117.000)"><title>ЗАКРЫТ</title>
+      <path transform="translate(-7.720 0) scale(0.27075 0.28500) translate(-3.250 -5)" stroke-width="1.950" d="M.3 1Q1.5 0 3 0C7.4 0 7.3 4.7 3.4 4.7H2.1M3.4 4.7C7.7 4.7 7.6 10 3 10Q1 10 0 8.8"/>
+      <path transform="translate(-4.732 0) scale(0.27075 0.28500) translate(-3.500 -5)" stroke-width="1.950" d="M0 10L3 0H4L7 10M1 7H6"/>
+      <path transform="translate(-1.744 0) scale(0.27075 0.28500) translate(-3.250 -5)" stroke-width="1.950" d="M0 0V10M6.4 0L2.6 4.7L6.5 10M0 4.7H2.6"/>
+      <path transform="translate(1.176 0) scale(0.27075 0.28500) translate(-3.250 -5)" stroke-width="1.950" d="M0 10V0H3.5C7.4 0 7.4 5.7 3.5 5.7H0"/>
+      <path transform="translate(4.380 0) scale(0.27075 0.28500) translate(-4.300 -5)" stroke-width="1.950" d="M0 0V10H3.1C7 10 7 4.6 3.1 4.6H0M8.6 0V10"/>
+      <path transform="translate(7.652 0) scale(0.27075 0.28500) translate(-3.500 -5)" stroke-width="1.950" d="M0 0H7M3.5 0V10"/>
+    </g>
+  </g>
+  <g id="button-1598-lamptest">
+    <g aria-label="КОНТРОЛЬ" transform="translate(63.990 109.800)"><title>КОНТРОЛЬ</title>
+      <path transform="translate(-10.335 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0V10M6.4 0L2.6 4.7L6.5 10M0 4.7H2.6"/>
+      <path transform="translate(-7.409 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 3.3C0 -1.2 6.7 -1.2 6.7 3.3V6.7C6.7 11.2 0 11.2 0 6.7Z"/>
+      <path transform="translate(-4.483 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0V10M6.5 0V10M0 4.8H6.5"/>
+      <path transform="translate(-1.490 0) scale(0.26600 0.28000) translate(-3.500 -5)" stroke-width="1.950" d="M0 0H7M3.5 0V10"/>
+      <path transform="translate(1.503 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 10V0H3.5C7.4 0 7.4 5.7 3.5 5.7H0"/>
+      <path transform="translate(4.429 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 3.3C0 -1.2 6.7 -1.2 6.7 3.3V6.7C6.7 11.2 0 11.2 0 6.7Z"/>
+      <path transform="translate(7.382 0) scale(0.26600 0.28000) translate(-3.350 -5)" stroke-width="1.950" d="M0 10Q1.2 10 1.5 7.6L2.2 0H6.7V10"/>
+      <path transform="translate(10.335 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0V10H3.1C7.2 10 7.2 4.6 3.1 4.6H0"/>
+    </g>
+    <g aria-label="ЛАМП" transform="translate(63.990 114.200)"><title>ЛАМП</title>
+      <path transform="translate(-5.309 0) scale(0.26600 0.28000) translate(-3.350 -5)" stroke-width="1.950" d="M0 10Q1.2 10 1.5 7.6L2.2 0H6.7V10"/>
+      <path transform="translate(-1.854 0) scale(0.26600 0.28000) translate(-3.500 -5)" stroke-width="1.950" d="M0 10L3 0H4L7 10M1 7H6"/>
+      <path transform="translate(1.774 0) scale(0.26600 0.28000) translate(-4.000 -5)" stroke-width="1.950" d="M0 10V0L4 7L8 0V10"/>
+      <path transform="translate(5.336 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 10V0H6.5V10"/>
+    </g>
+  </g>
+  <g id="button-1754-start">
+    <g aria-label="ЗАПУСК" transform="translate(29.840 138.200)"><title>ЗАПУСК</title>
+      <path transform="translate(-7.805 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M.3 1Q1.5 0 3 0C7.4 0 7.3 4.7 3.4 4.7H2.1M3.4 4.7C7.7 4.7 7.6 10 3 10Q1 10 0 8.8"/>
+      <path transform="translate(-4.641 0) scale(0.27550 0.29000) translate(-3.500 -5)" stroke-width="1.950" d="M0 10L3 0H4L7 10M1 7H6"/>
+      <path transform="translate(-1.478 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M0 10V0H6.5V10"/>
+      <path transform="translate(1.616 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0L3.5 6.4M6.8 0L2.7 8.5Q2.1 10 0.6 10"/>
+      <path transform="translate(4.710 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M6.3 1.6C5 -1 0 -.5 0 3.2V6.8C0 10.5 5 11 6.3 8.3"/>
+      <path transform="translate(7.805 0) scale(0.27550 0.29000) translate(-3.250 -5)" stroke-width="1.950" d="M0 0V10M6.4 0L2.6 4.7L6.5 10M0 4.7H2.6"/>
+    </g>
+  </g>
+  <g id="button-1756-stop">
+    <g aria-label="СТОП" transform="translate(63.990 139.200)"><title>СТОП</title>
+      <path transform="translate(-5.035 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M6.3 1.6C5 -1 0 -.5 0 3.2V6.8C0 10.5 5 11 6.3 8.3"/>
+      <path transform="translate(-1.656 0) scale(0.26600 0.28000) translate(-3.500 -5)" stroke-width="1.950" d="M0 0H7M3.5 0V10"/>
+      <path transform="translate(1.723 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 3.3C0 -1.2 6.7 -1.2 6.7 3.3V6.7C6.7 11.2 0 11.2 0 6.7Z"/>
+      <path transform="translate(5.036 0) scale(0.26600 0.28000) translate(-3.250 -5)" stroke-width="1.950" d="M0 10V0H6.5V10"/>
+    </g>
+  </g>
+  <g id="gauge-1758-oil-caption">
+    <g aria-label="Т" transform="translate(115.562 179.850)"><title>Т</title>
+      <path transform="translate(0.000 0) scale(0.41325 0.43500) translate(-3.500 -5)" stroke-width="1.820" d="M0 0H7M3.5 0V10"/>
+    </g>
+    <circle cx="118.159" cy="178.450" r="0.68" stroke-width="0.46"/>
+    <g aria-label="МАСЛА" transform="translate(129.436 180.400)"><title>МАСЛА</title>
+      <path transform="translate(-5.969 0) scale(0.28975 0.30500) translate(-4.000 -5)" stroke-width="1.950" d="M0 10V0L4 7L8 0V10"/>
+      <path transform="translate(-2.782 0) scale(0.28975 0.30500) translate(-3.500 -5)" stroke-width="1.950" d="M0 10L3 0H4L7 10M1 7H6"/>
+      <path transform="translate(0.188 0) scale(0.28975 0.30500) translate(-3.250 -5)" stroke-width="1.950" d="M6.3 1.6C5 -1 0 -.5 0 3.2V6.8C0 10.5 5 11 6.3 8.3"/>
+      <path transform="translate(3.115 0) scale(0.28975 0.30500) translate(-3.350 -5)" stroke-width="1.950" d="M0 10Q1.2 10 1.5 7.6L2.2 0H6.7V10"/>
+      <path transform="translate(6.114 0) scale(0.28975 0.30500) translate(-3.500 -5)" stroke-width="1.950" d="M0 10L3 0H4L7 10M1 7H6"/>
+    </g>
+  </g>
+  <g id="gauge-1762-egt-caption">
+    <g aria-label="Т" transform="translate(185.888 179.850)"><title>Т</title>
+      <path transform="translate(0.000 0) scale(0.41325 0.43500) translate(-3.500 -5)" stroke-width="1.820" d="M0 0H7M3.5 0V10"/>
+    </g>
+    <circle cx="188.485" cy="178.450" r="0.68" stroke-width="0.46"/>
+    <g aria-label="ВЫХОД ГАЗОВ" transform="translate(208.136 180.400)"><title>ВЫХОД ГАЗОВ</title>
+      <path transform="translate(-14.560 0) scale(0.28975 0.30500) translate(-3.250 -5)" stroke-width="1.950" d="M0 0H3.7C7.2 0 7.2 4.8 3.7 4.8H0M3.7 4.8C7.6 4.8 7.6 10 3.7 10H0V0"/>
+      <path transform="translate(-11.358 0) scale(0.28975 0.30500) translate(-4.300 -5)" stroke-width="1.950" d="M0 0V10H3.1C7 10 7 4.6 3.1 4.6H0M8.6 0V10"/>
+      <path transform="translate(-8.156 0) scale(0.28975 0.30500) translate(-3.250 -5)" stroke-width="1.950" d="M0 0L6.5 10M6.5 0L0 10"/>
+      <path transform="translate(-5.259 0) scale(0.28975 0.30500) translate(-3.250 -5)" stroke-width="1.950" d="M0 3.3C0 -1.2 6.7 -1.2 6.7 3.3V6.7C6.7 11.2 0 11.2 0 6.7Z"/>
+      <path transform="translate(-2.361 0) scale(0.28975 0.30500) translate(-3.250 -5)" stroke-width="1.950" d="M0 10L1.7 7.5L2.5 0H6.5V10M-.4 11.6V10H8V11.6"/>
+      <path transform="translate(2.825 0) scale(0.28975 0.30500) translate(-3.250 -5)" stroke-width="1.950" d="M0 10V0H6"/>
+      <path transform="translate(5.795 0) scale(0.28975 0.30500) translate(-3.500 -5)" stroke-width="1.950" d="M0 10L3 0H4L7 10M1 7H6"/>
+      <path transform="translate(8.765 0) scale(0.28975 0.30500) translate(-3.250 -5)" stroke-width="1.950" d="M.3 1Q1.5 0 3 0C7.4 0 7.3 4.7 3.4 4.7H2.1M3.4 4.7C7.7 4.7 7.6 10 3 10Q1 10 0 8.8"/>
+      <path transform="translate(11.662 0) scale(0.28975 0.30500) translate(-3.250 -5)" stroke-width="1.950" d="M0 3.3C0 -1.2 6.7 -1.2 6.7 3.3V6.7C6.7 11.2 0 11.2 0 6.7Z"/>
+      <path transform="translate(14.560 0) scale(0.28975 0.30500) translate(-3.250 -5)" stroke-width="1.950" d="M0 0H3.7C7.2 0 7.2 4.8 3.7 4.8H0M3.7 4.8C7.6 4.8 7.6 10 3.7 10H0V0"/>
+    </g>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,301 @@
+{
+  "version": "v097",
+  "textures": {
+    "ALBD": "outputs/APU_panel_v097_ALBD.png",
+    "COMP": "outputs/APU_panel_v097_COMP.png",
+    "NORM_DX": "outputs/APU_panel_v097_NORM_DX.png",
+    "SVG": "outputs/APU_panel_v097.svg"
+  },
+  "resolution": [
+    4096,
+    4096
+  ],
+  "uv_layer_name": "APU_Panel",
+  "panel_frame_fe_mm": {
+    "origin_TL_fe_mm": [
+      -76.394,
+      -585.842,
+      -326.343
+    ],
+    "U_right_axis": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "V_down_axis": [
+      0.175871,
+      0.0,
+      -0.984413
+    ],
+    "normal_axis": [
+      0.984413,
+      0.0,
+      0.175871
+    ],
+    "width_mm": 269.088,
+    "height_mm": 193.306
+  },
+  "faceplate_projection": {
+    "px_per_mm": 14.336000000000002,
+    "margin_px": [
+      40.0,
+      40.0
+    ],
+    "pixel_box_top_left": [
+      40.0,
+      40.0,
+      3897.645568000001,
+      2811.2348160000006
+    ],
+    "formula_blender_uv": {
+      "U": "(40.0 + u_mm * 14.336000000000002) / 4096",
+      "V": "1.0 - (40.0 + v_mm * 14.336000000000002) / 4096"
+    },
+    "u_scale": 0.0035000000000000005,
+    "u_offset": 0.009765625,
+    "v_scale": -0.0035000000000000005,
+    "v_offset": 0.990234375,
+    "uv_bounds_blender": {
+      "u_min": 0.009766,
+      "u_max": 0.951574,
+      "v_min": 0.313663,
+      "v_max": 0.990234
+    }
+  },
+  "hardware_screw_tiles": {
+    "count": 16,
+    "tile_size_px": 128,
+    "role_hint": "0..3 oil-temp, 4..7 egt, 8..11 corners, 12..13 large bottom fasteners, 14 center, 15 spare",
+    "tiles": [
+      {
+        "index": 0,
+        "center_px": [
+          111.5,
+          2963.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.027222,
+          0.276489
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 1,
+        "center_px": [
+          259.5,
+          2963.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.063354,
+          0.276489
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 2,
+        "center_px": [
+          407.5,
+          2963.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.099487,
+          0.276489
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 3,
+        "center_px": [
+          555.5,
+          2963.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.13562,
+          0.276489
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 4,
+        "center_px": [
+          703.5,
+          2963.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.171753,
+          0.276489
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 5,
+        "center_px": [
+          851.5,
+          2963.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.207886,
+          0.276489
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 6,
+        "center_px": [
+          999.5,
+          2963.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.244019,
+          0.276489
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 7,
+        "center_px": [
+          1147.5,
+          2963.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.280151,
+          0.276489
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 8,
+        "center_px": [
+          111.5,
+          3111.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.027222,
+          0.240356
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 9,
+        "center_px": [
+          259.5,
+          3111.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.063354,
+          0.240356
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 10,
+        "center_px": [
+          407.5,
+          3111.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.099487,
+          0.240356
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 11,
+        "center_px": [
+          555.5,
+          3111.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.13562,
+          0.240356
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 12,
+        "center_px": [
+          703.5,
+          3111.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.171753,
+          0.240356
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 13,
+        "center_px": [
+          851.5,
+          3111.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.207886,
+          0.240356
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 14,
+        "center_px": [
+          999.5,
+          3111.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.244019,
+          0.240356
+        ],
+        "radius_uv": 0.01262
+      },
+      {
+        "index": 15,
+        "center_px": [
+          1147.5,
+          3111.5
+        ],
+        "radius_px": 51.692,
+        "center_uv_blender": [
+          0.280151,
+          0.240356
+        ],
+        "radius_uv": 0.01262
+      }
+    ]
+  },
+  "button_well_wall_strip": {
+    "pixel_box_top_left": [
+      40,
+      3260,
+      3898,
+      3772
+    ],
+    "uv_bounds_blender": {
+      "u_min": 0.009766,
+      "u_max": 0.95166,
+      "v_top_rim": 0.204102,
+      "v_bottom_floor": 0.079102
+    },
+    "notes": "v_top_rim (top edge) has worn bare-aluminum chamfer lip; lower 85% is RAL 6033 satin enamel"
+  },
+  "normal_convention": "DirectX (+v down; invert G channel in Blender shader identical to FE84_Panel)",
+  "comp_channels": {
+    "R": "Ambient Occlusion",
+    "G": "Roughness",
+    "B": "Metallic"
+  }
+}

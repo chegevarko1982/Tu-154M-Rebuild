@@ -1,0 +1,117 @@
+{
+  "version": "v097",
+  "atlas_png": "outputs/APU_scales97.png",
+  "atlas_svg": "outputs/APU_scales97.svg",
+  "individual_svgs": {
+    "rpm_1760": "outputs/APU_rpm_v097.svg",
+    "oil_temp_1758": "outputs/APU_oil_v097.svg",
+    "egt_1762": "outputs/APU_egt_v097.svg"
+  },
+  "resolution": [
+    2048,
+    2048
+  ],
+  "tile_size": 1024,
+  "uv_layer_name": "APU_Scales",
+  "orientation_deg": 0.0,
+  "dials": {
+    "rpm_1760": {
+      "node_id": 1760,
+      "type": "\u0418\u0422\u042d-1 (RPM %)",
+      "quadrant": "top_left",
+      "tile_origin_px": [
+        0,
+        0
+      ],
+      "dial_center_px": [
+        512.0,
+        512.0
+      ],
+      "dial_radius_px": 470.0,
+      "mapped_dial_radius_mm": 34.936,
+      "needle_pivot_offset_mm": [
+        0.004,
+        -0.051
+      ],
+      "scale_law_cw_from_12_deg": "50.0 + 3.10 * percent (0..110%)",
+      "tick_count": 111,
+      "uv_center_blender": [
+        0.25,
+        0.75
+      ],
+      "uv_radius_blender": [
+        0.2294921875,
+        0.2294921875
+      ]
+    },
+    "oil_temp_1758": {
+      "node_id": 1758,
+      "type": "\u0422\u0423\u042d-48 (Oil Temp \u00d710\u00b0C)",
+      "quadrant": "top_right",
+      "tile_origin_px": [
+        1024,
+        0
+      ],
+      "dial_center_px": [
+        1536.0,
+        512.0
+      ],
+      "dial_radius_px": 470.0,
+      "mapped_dial_radius_mm": 26.672,
+      "needle_pivot_offset_mm": [
+        0.004,
+        5.548
+      ],
+      "needle_pivot_tile_px": [
+        512.07,
+        609.76
+      ],
+      "scale_range_cw_from_12_deg": [
+        -58.08,
+        68.25
+      ],
+      "tick_count_total": 23,
+      "tick_count_nominal_range": 21,
+      "notes": "23 ticks (-7..15, matching RA-85663 & RC-39); ticks radiate from eccentric needle pivot (+5.548 mm down). Lower ~42% covered by 3D black mask.",
+      "uv_center_blender": [
+        0.75,
+        0.75
+      ],
+      "uv_radius_blender": [
+        0.2294921875,
+        0.2294921875
+      ]
+    },
+    "egt_1762": {
+      "node_id": 1762,
+      "type": "\u0422\u0412\u0413-1 / \u0422\u0426\u0422-9 (EGT \u00d7100\u00b0C)",
+      "quadrant": "bottom_left",
+      "tile_origin_px": [
+        0,
+        1024
+      ],
+      "dial_center_px": [
+        512.0,
+        1536.0
+      ],
+      "dial_radius_px": 470.0,
+      "mapped_dial_radius_mm": 26.672,
+      "needle_pivot_offset_mm": [
+        0.059,
+        -0.036
+      ],
+      "scale_law_cw_from_12_deg": "-120.0 + (240.0/45.0) * k (k=0..45, 20\u00b0C step)",
+      "tick_count": 46,
+      "center_cap_clearance_r_px": 188.0,
+      "uv_center_blender": [
+        0.25,
+        0.25
+      ],
+      "uv_radius_blender": [
+        0.2294921875,
+        0.2294921875
+      ]
+    }
+  },
+  "projection_formula_notes": "For any dial vertex at local offset (du_mm, dv_down_mm) from dial_center_panel_mm: U = uv_center_blender[0] + (du_mm / mapped_dial_radius_mm) * uv_radius_blender[0]; V = uv_center_blender[1] - (dv_down_mm / mapped_dial_radius_mm) * uv_radius_blender[1]. Note oil_temp_1758 maps visible dial opening R=26.672 mm (inside \u00d860 mm bezel) to R_DIAL=470 px!"
+}

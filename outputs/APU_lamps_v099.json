@@ -1,0 +1,255 @@
+{
+  "version": "v099",
+  "texture": "outputs/APU_lamps_v099_LIT.png",
+  "resolution": [
+    1024,
+    1024
+  ],
+  "uv_layer_name": "APU98_Lit",
+  "references": [
+    "references/apu/ts5m-apu-lit-macro.jpg",
+    "references/apu/ra85663-apu-lit.jpg",
+    "references/apu/tu154m-oblique-apu-lit.jpg"
+  ],
+  "notes": "Matches real Soviet ТС-5М optical macro (ts5m-apu-lit-macro.jpg): ALL 10 windows use bright luminous colored GOST letters on deep dark smoky tinted glass with subtle inner glass bevel scatter. Identical 1024x1024 UV coordinates to v098 so APU98_Lit UV maps 1:1. Keeps exact Tu-154M RC-39 / RA-85663 node positions & colors (2172..2181); Р МАСЛА and Р ТОПЛИВА centered on 1 single line.",
+  "tiles": {
+    "2180": {
+      "node_id": 2180,
+      "role": "ann_low_oil",
+      "row": 0,
+      "col": 0,
+      "color_kind": "red",
+      "text": [
+        "УРОВЕНЬ",
+        "МАСЛА"
+      ],
+      "rc39_material_name": "cockpit_eng_lamps_M_RUS_llghts_apu_low_oil_new_lit",
+      "pixel_box_top_left": [
+        56,
+        10,
+        456,
+        198
+      ],
+      "uv_box_blender": {
+        "u_min": 0.054688,
+        "u_max": 0.445312,
+        "v_min": 0.806641,
+        "v_max": 0.990234
+      }
+    },
+    "2181": {
+      "node_id": 2181,
+      "role": "ann_doors_open",
+      "row": 0,
+      "col": 1,
+      "color_kind": "green",
+      "text": [
+        "СТВОРКИ",
+        "ОТКРЫТЫ"
+      ],
+      "rc39_material_name": "cockpit_eng_lamps_M_RUS_lls_apu_doors_open_new_lit",
+      "pixel_box_top_left": [
+        568,
+        10,
+        968,
+        198
+      ],
+      "uv_box_blender": {
+        "u_min": 0.554688,
+        "u_max": 0.945312,
+        "v_min": 0.806641,
+        "v_max": 0.990234
+      }
+    },
+    "2178": {
+      "node_id": 2178,
+      "role": "ann_low_oil_press",
+      "row": 1,
+      "col": 0,
+      "color_kind": "red",
+      "text": [
+        "Р МАСЛА"
+      ],
+      "rc39_material_name": "cockpit_eng_lamps_M_RUS_llpu_low_oil_press_new_lit",
+      "pixel_box_top_left": [
+        56,
+        214,
+        456,
+        402
+      ],
+      "uv_box_blender": {
+        "u_min": 0.054688,
+        "u_max": 0.445312,
+        "v_min": 0.607422,
+        "v_max": 0.791016
+      }
+    },
+    "2179": {
+      "node_id": 2179,
+      "role": "ann_fuel_press",
+      "row": 1,
+      "col": 1,
+      "color_kind": "green",
+      "text": [
+        "Р ТОПЛИВА"
+      ],
+      "rc39_material_name": "cockpit_eng_lamps_M_RUS_lls_apu_fuel_press_new_lit",
+      "pixel_box_top_left": [
+        568,
+        214,
+        968,
+        402
+      ],
+      "uv_box_blender": {
+        "u_min": 0.554688,
+        "u_max": 0.945312,
+        "v_min": 0.607422,
+        "v_max": 0.791016
+      }
+    },
+    "2176": {
+      "node_id": 2176,
+      "role": "ann_high_temp",
+      "row": 2,
+      "col": 0,
+      "color_kind": "red",
+      "text": [
+        "ПРЕДЕЛЬН.",
+        "ТЕМПЕРАТ."
+      ],
+      "rc39_material_name": "cockpit_eng_lamps_M_RUS_llts_apu_high_temp_new_lit",
+      "pixel_box_top_left": [
+        56,
+        418,
+        456,
+        606
+      ],
+      "uv_box_blender": {
+        "u_min": 0.054688,
+        "u_max": 0.445312,
+        "v_min": 0.408203,
+        "v_max": 0.591797
+      }
+    },
+    "2177": {
+      "node_id": 2177,
+      "role": "ann_start_ready",
+      "row": 2,
+      "col": 1,
+      "color_kind": "green",
+      "text": [
+        "ГОТОВ К",
+        "ЗАПУСКУ"
+      ],
+      "rc39_material_name": "cockpit_eng_lamps_M_RUS_ll_apu_start_ready_new_lit",
+      "pixel_box_top_left": [
+        568,
+        418,
+        968,
+        606
+      ],
+      "uv_box_blender": {
+        "u_min": 0.554688,
+        "u_max": 0.945312,
+        "v_min": 0.408203,
+        "v_max": 0.591797
+      }
+    },
+    "2175": {
+      "node_id": 2175,
+      "role": "ann_high_rpm",
+      "row": 3,
+      "col": 0,
+      "color_kind": "red",
+      "text": [
+        "ПРЕДЕЛЬН.",
+        "ОБОРОТЫ"
+      ],
+      "rc39_material_name": "cockpit_eng_lamps_M_RUS_llhts_apu_high_rpm_new_lit",
+      "pixel_box_top_left": [
+        56,
+        622,
+        456,
+        810
+      ],
+      "uv_box_blender": {
+        "u_min": 0.054688,
+        "u_max": 0.445312,
+        "v_min": 0.208984,
+        "v_max": 0.392578
+      }
+    },
+    "2174": {
+      "node_id": 2174,
+      "role": "ann_work_mode",
+      "row": 3,
+      "col": 1,
+      "color_kind": "green",
+      "text": [
+        "ВЫХОД НА",
+        "РЕЖИМ"
+      ],
+      "rc39_material_name": "cockpit_eng_lamps_M_RUS_llts_apu_work_mode_new_lit",
+      "pixel_box_top_left": [
+        568,
+        622,
+        968,
+        810
+      ],
+      "uv_box_blender": {
+        "u_min": 0.554688,
+        "u_max": 0.945312,
+        "v_min": 0.208984,
+        "v_max": 0.392578
+      }
+    },
+    "2172": {
+      "node_id": 2172,
+      "role": "ann_pta6_fail",
+      "row": 4,
+      "col": 0,
+      "color_kind": "red",
+      "text": [
+        "ПТА-6М",
+        "НЕИСПРАВ."
+      ],
+      "rc39_material_name": "cockpit_eng_lamps_M_RUS_llts_apu_pta6_fail_new_lit",
+      "pixel_box_top_left": [
+        56,
+        826,
+        456,
+        1014
+      ],
+      "uv_box_blender": {
+        "u_min": 0.054688,
+        "u_max": 0.445312,
+        "v_min": 0.009766,
+        "v_max": 0.193359
+      }
+    },
+    "2173": {
+      "node_id": 2173,
+      "role": "ann_start_apu",
+      "row": 4,
+      "col": 1,
+      "color_kind": "amber",
+      "text": [
+        "ЗАПУСТИ",
+        "ВСУ"
+      ],
+      "rc39_material_name": "cockpit_eng_lamps_M_RUS_llts_apu_start_apu_new_lit",
+      "pixel_box_top_left": [
+        568,
+        826,
+        968,
+        1014
+      ],
+      "uv_box_blender": {
+        "u_min": 0.554688,
+        "u_max": 0.945312,
+        "v_min": 0.009766,
+        "v_max": 0.193359
+      }
+    }
+  }
+}

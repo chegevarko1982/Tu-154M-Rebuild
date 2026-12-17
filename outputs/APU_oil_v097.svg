@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>Ту-154М · ВСУ ТУЭ-48 Т° Масла ×10°C (1758) · v097</title>
+<rect width="1024" height="1024" fill="#191a1b"/>
+  <g id="oil-ticks">
+    <rect x="-5.25" y="-436.66" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(-69.600)"/>
+    <rect x="-5.25" y="-431.90" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(-63.720)"/>
+    <rect x="-8.25" y="-428.91" width="16.50" height="62.00" rx="3.63" fill="#eee8d6" transform="translate(512.07 609.76) rotate(-58.080)"/>
+    <rect x="-5.25" y="-424.33" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(-51.930)"/>
+    <rect x="-5.25" y="-419.39" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(-45.880)"/>
+    <rect x="-5.25" y="-415.87" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(-39.470)"/>
+    <rect x="-5.25" y="-414.99" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(-33.150)"/>
+    <rect x="-8.25" y="-411.29" width="16.50" height="62.00" rx="3.63" fill="#eee8d6" transform="translate(512.07 609.76) rotate(-26.720)"/>
+    <rect x="-5.25" y="-408.82" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(-20.320)"/>
+    <rect x="-5.25" y="-408.11" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(-13.930)"/>
+    <rect x="-5.25" y="-408.11" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(-7.360)"/>
+    <rect x="-5.25" y="-407.23" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(-0.860)"/>
+    <rect x="-8.25" y="-409.70" width="16.50" height="62.00" rx="3.63" fill="#eee8d6" transform="translate(512.07 609.76) rotate(5.570)"/>
+    <rect x="-5.25" y="-408.64" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(11.980)"/>
+    <rect x="-5.25" y="-408.82" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(18.280)"/>
+    <rect x="-5.25" y="-412.17" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(24.830)"/>
+    <rect x="-5.25" y="-413.93" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(31.080)"/>
+    <rect x="-8.25" y="-417.98" width="16.50" height="62.00" rx="3.63" fill="#eee8d6" transform="translate(512.07 609.76) rotate(37.530)"/>
+    <rect x="-5.25" y="-420.10" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(43.550)"/>
+    <rect x="-5.25" y="-423.62" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(49.870)"/>
+    <rect x="-5.25" y="-429.44" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(56.020)"/>
+    <rect x="-5.25" y="-430.85" width="10.50" height="44.00" rx="2.31" fill="#dcd6c5" transform="translate(512.07 609.76) rotate(62.080)"/>
+    <rect x="-8.25" y="-435.60" width="16.50" height="62.00" rx="3.63" fill="#eee8d6" transform="translate(512.07 609.76) rotate(68.250)"/>
+  </g>
+  <g id="oil-numerals">
+  <g fill="none" stroke="#eee8d6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1 0 H12" transform="translate(197.73 484.77) scale(3.6500) translate(-7.00 0)" stroke-width="4.100"/>
+    <path d="M12.5 -12 H1.8 L1.2 -1.2 C6 -4.5 13.2 -2.8 13.2 4.8 C13.2 13 3.2 13.2 0.8 8.2" transform="translate(259.78 484.77) scale(3.6500) translate(-7.00 0)" stroke-width="4.100"/>
+  </g>
+  <g fill="none" stroke="#eee8d6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1 -5 C1 -13 13 -13 13 -5 V5 C13 13 1 13 1 5 Z" transform="translate(386.97 371.03) scale(3.6500) translate(-7.00 0)" stroke-width="4.100"/>
+  </g>
+  <g fill="none" stroke="#eee8d6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12.5 -12 H1.8 L1.2 -1.2 C6 -4.5 13.2 -2.8 13.2 4.8 C13.2 13 3.2 13.2 0.8 8.2" transform="translate(539.24 338.67) scale(3.6500) translate(-7.00 0)" stroke-width="4.100"/>
+  </g>
+  <g fill="none" stroke="#eee8d6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 -12 V12" transform="translate(656.35 407.68) scale(3.5500) translate(-7.00 0)" stroke-width="4.100"/>
+    <path d="M1 -5 C1 -13 13 -13 13 -5 V5 C13 13 1 13 1 5 Z" transform="translate(706.94 407.68) scale(3.5500) translate(-7.00 0)" stroke-width="4.100"/>
+  </g>
+  <g fill="none" stroke="#eee8d6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 -12 V12" transform="translate(779.33 542.44) scale(3.5500) translate(-7.00 0)" stroke-width="4.100"/>
+    <path d="M12.5 -12 H1.8 L1.2 -1.2 C6 -4.5 13.2 -2.8 13.2 4.8 C13.2 13 3.2 13.2 0.8 8.2" transform="translate(829.92 542.44) scale(3.5500) translate(-7.00 0)" stroke-width="4.100"/>
+  </g>
+  </g>
+  <g id="oil-unit">
+  <g fill="none" stroke="#eee8d6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 -6 L12 6 M12 -6 L2 6" transform="translate(427.35 158.00) scale(2.6000) translate(-7.00 0)" stroke-width="3.485"/>
+    <path d="M7 -12 V12" transform="translate(464.40 158.00) scale(2.6000) translate(-7.00 0)" stroke-width="4.100"/>
+    <path d="M1 -5 C1 -13 13 -13 13 -5 V5 C13 13 1 13 1 5 Z" transform="translate(502.75 158.00) scale(2.6000) translate(-7.00 0)" stroke-width="4.100"/>
+    <path d="M7 -10.5 C4.2 -10.5 4.2 -5.5 7 -5.5 C9.8 -5.5 9.8 -10.5 7 -10.5 Z" transform="translate(543.05 158.00) scale(2.6000) translate(-7.00 0)" stroke-width="2.952"/>
+    <path d="M12.8 -7.8 C10.5 -13.2 1.2 -12.5 1.2 -4.5 V4.5 C1.2 12.5 10.5 13.2 12.8 7.8" transform="translate(583.35 158.00) scale(2.6000) translate(-7.00 0)" stroke-width="4.100"/>
+  </g>
+  </g>
+</svg>
